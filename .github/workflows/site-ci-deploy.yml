@@ -30,6 +30,8 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          # Keep commit history for post dates without downloading historical assets.
+          filter: blob:none
 
       - name: Setup Pages
         id: pages
