@@ -1,8 +1,7 @@
 # 🚀 Harshit Yadav's Tech Blog
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fharshityadav.in)](https://harshityadav.in)
-[![Jekyll](https://img.shields.io/badge/Jekyll-7.3.1-CC0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
-[![Chirpy Theme](https://img.shields.io/badge/Theme-Chirpy-blue)](https://github.com/cotes2020/jekyll-theme-chirpy)
+[![Chirpy version](https://img.shields.io/badge/Chirpy-7.6-blue)](https://github.com/cotes2020/jekyll-theme-chirpy/releases/tag/v7.6.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > Personal tech blog covering machine learning, data science, backend engineering, system design, events, and more
@@ -43,7 +42,7 @@ This is the source code for my personal tech blog, where I share insights, proje
 ## 🛠️ Technology Stack
 
 - **Static Site Generator:** [Jekyll](https://jekyllrb.com/) (Ruby-based)
-- **Theme:** [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) v7.3.1
+- **Theme:** [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) v7.6
 - **Hosting:** GitHub Pages
 - **Comments:** [Giscus](https://giscus.app/) (GitHub Discussions)
 - **Containerization:** Docker
